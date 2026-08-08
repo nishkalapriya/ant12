@@ -92,7 +92,7 @@
 	////////////////////////////////////////////////////
 	// 08. Mobile Menu Js
 	$('#mobile-menu').meanmenu({
-		meanMenuContainer: 'body',
+		meanMenuContainer: '.mobile-menu',
 		meanScreenWidth: "991",
 		meanExpand: ['<i class="fal fa-plus"></i>'],
 	});
@@ -100,7 +100,7 @@
 	////////////////////////////////////////////////////
 	// 08. Mobile Menu Js
 	$('#mobile-menu-2').meanmenu({
-		meanMenuContainer: 'body',
+		meanMenuContainer: '.mobile-menu-2',
 		meanScreenWidth: "1199",
 		meanExpand: ['<i class="fal fa-plus"></i>'],
 	});
